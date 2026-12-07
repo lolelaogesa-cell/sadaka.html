@@ -1,2 +1,1 @@
-# sadaka.html
-sadaka.html
+index.html
